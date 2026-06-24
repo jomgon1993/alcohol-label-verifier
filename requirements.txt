@@ -1,0 +1,4 @@
+streamlit>=1.40
+anthropic>=0.40          # cloud provider (default); remove if using a different backend
+openai>=1.50             # optional alternate cloud provider
+pytest>=8.0              # tests only
